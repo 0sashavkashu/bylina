@@ -1,0 +1,7 @@
+.secrets/
+__pycache__/
+*.pyc
+*.log
+Thumbs.db
+desktop.ini
+_пробные_*
